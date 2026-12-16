@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Persian boxes get the Jalali (Shamsi) date under the clock by default;
+         a theme's config.json can turn it back off with "shamsi_date": false. -->
+    <bool name="shamsi_date">true</bool>
+</resources>

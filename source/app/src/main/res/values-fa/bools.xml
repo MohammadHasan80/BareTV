@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Persian is right-to-left: mirror the menu bar and the app grid like Hebrew. -->
+    <bool name="rtl_app_grid">true</bool>
+    <bool name="rtl_menu_bar">true</bool>
+    <!-- "سه‌شنبه ۲۳ دی" can be long next to a wide clock; keep it on two lines. -->
+    <bool name="date_single_line">false</bool>
+</resources>
