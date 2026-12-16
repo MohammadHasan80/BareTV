@@ -4,7 +4,9 @@
 
 **لانچر سبک و مینیمال برای اندروید باکس و اندروید تی‌وی — بدون تبلیغ، بدون شلوغی**
 
-دانلود: [BareTV.apk](BareTV.apk) · نسخه 1.0 · برای Android 8.0 به بالا (اندروید باکس، اندروید تی‌وی، پروژکتور)
+دانلود: [BareTV.apk](BareTV.apk) یا از بخش [Releases](https://github.com/MohammadHasan80/BareTV/releases/latest) · نسخه 1.0 · برای Android 8.0 به بالا (اندروید باکس، اندروید تی‌وی، پروژکتور)
+
+<img src="screenshots/hero-tv.jpg" width="70%" alt="BareTV روی اندروید باکس">
 
 </div>
 
@@ -27,6 +29,29 @@ BareTV یک صفحه اصلی (لانچر) سبک و مینیمال برای **�
 | **تاریخ شمسی** | روی دستگاه‌های فارسی، تاریخ جلالی زیر ساعت نمایش داده می‌شود |
 | **تنظیمات روی دستگاه** | تعداد ستون‌ها، شفافیت داک، تصویر پس‌زمینه، انیمیشن‌ها و مرتب‌سازی برنامه‌ها |
 | **محافظت از دکمه خانه** | حتی بعد از ری‌استارت، دکمه خانه ریموت BareTV را باز می‌کند |
+
+## نمای برنامه
+
+<p align="center">
+  <img src="screenshots/home.jpg" width="49%" alt="صفحه اصلی">
+  <img src="screenshots/app-library.jpg" width="49%" alt="کتابخانه برنامه‌ها">
+</p>
+<p align="center">
+  <img src="screenshots/inputs-menu.jpg" width="49%" alt="منوی ورودی‌ها">
+  <img src="screenshots/quick-settings.jpg" width="49%" alt="تنظیمات سریع">
+</p>
+<p align="center">
+  <img src="screenshots/reorder-apps.jpg" width="49%" alt="جابه‌جایی برنامه‌ها">
+  <img src="screenshots/clock-screensaver.jpg" width="49%" alt="محافظ صفحه‌نمایش">
+</p>
+<p align="center">
+  <img src="screenshots/theme-glass.jpg" width="49%" alt="تم شیشه‌ای">
+  <img src="screenshots/theme-scenes.jpg" width="49%" alt="تم صحنه‌ها">
+</p>
+
+از راست به چپ در هر ردیف: **صفحه اصلی** با داک برنامه‌ها و دکمه‌های شیشه‌ای · **کتابخانه برنامه‌ها** · **منوی ورودی‌ها (HDMI)** · **تنظیمات سریع** · **جابه‌جایی و مرتب‌سازی برنامه‌ها** · **محافظ صفحه‌نمایش ساعت** · **تم شیشه‌ای** · **تم صحنه‌ها**. تمام صفحه‌ها با ریموت و دکمه‌های جهت‌دار (D-pad) قابل استفاده‌اند.
+
+> این تصاویر محیط همین لانچر را نشان می‌دهند و از مستندات پروژهٔ پایهٔ [CleanYourTV](https://github.com/Gathin23/cleanyourtv) گرفته شده‌اند؛ روی دستگاه‌های فارسی‌زبان، همین صفحه‌ها با رابط فارسی و تاریخ شمسی نمایش داده می‌شوند.
 
 ## نصب روی اندروید باکس
 
