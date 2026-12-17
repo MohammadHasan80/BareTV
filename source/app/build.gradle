@@ -11,9 +11,11 @@ android {
         // Xiaomi: docs/devices/xiaomi-mitv-aetp0-dofus.md (com.ts.launcher).
         // ColorOS TV: docs/devices/oppo-k9-55-oppocnm632.md (com.oneplus.tv.launcher2).
         applicationId providers.gradleProperty('launcherApplicationId').getOrElse('com.bare.tv')
-        minSdk 26
+        // 21 (Android 5.0) so the APK also installs on older boxes; the v1 signing
+        // scheme gets included automatically for anything below Android 7.0.
+        minSdk 21
         targetSdk 34
-        versionCode 1
+        versionCode 2
         versionName '1.0'
         // BOOT_LISTING=1 (build-and-install): builds BootListing enabled, for Hisense's Launch Management (#3304).
         manifestPlaceholders = [bootListing: providers.gradleProperty('bootListing').getOrElse('false')]
