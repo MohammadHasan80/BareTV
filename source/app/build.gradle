@@ -15,10 +15,17 @@ android {
         // scheme gets included automatically for anything below Android 7.0.
         minSdk 21
         targetSdk 34
-        versionCode 3
-        versionName '1.2.0'
+        versionCode 4
+        versionName '1.3.0'
         // BOOT_LISTING=1 (build-and-install): builds BootListing enabled, for Hisense's Launch Management (#3304).
         manifestPlaceholders = [bootListing: providers.gradleProperty('bootListing').getOrElse('false')]
+        // ARMv7-only package: the target boxes (e.g. FilimoBox FB-102) run a 32-bit
+        // armeabi-v7a CPU. The launcher itself is pure Java (no JNI); the tiny stub
+        // under src/main/jniLibs/armeabi-v7a plus this filter make Android treat the
+        // APK as an armeabi-v7a package.
+        ndk {
+            abiFilters 'armeabi-v7a'
+        }
     }
 
     buildTypes {
